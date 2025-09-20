@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: whitesmoke;
+      justify-content: center;
+    align-items: center;
+    place-items: center;
+}
+@media(min-width: 471px) and (max-width: 1367px) {
+    
+#tudo{
+    margin-top: 3%;
+    width: 60%;
+    height: 400px;
+    background-color: white;
+    align-items: center;
+    text-align: center;
+   
+    border-radius: 20px;
+    
+}
+input{
+    width: 60%;
+    height: 30px;
+    border: none;
+    border: 1px solid gray;
+    border-radius: 10px;
+    font-size: 16x;
+    text-align: center;
+
+}
+#btn{
+    background-color: rgb(37, 125, 207);
+    border: none;
+    border-radius:5px;
+    color:white;
+    font-size: 18px;
+    transition: all 0.55s ease-in-out;
+}
+#btn:hover{
+  scale: 1.1;
+}
+    
+}
+
+
+
+@media (max-width:470px) {
+    #tudo{
+    margin-top: 3%;
+    width: 80%;
+    height: 400px;
+    background-color: rgba(255, 255, 255, 0.897);
+    align-items: center;
+    text-align: center;
+  
+    
+    border-radius: 20px;
+}
+input{
+    width: 70%;
+    height: 30px;
+    border: none;
+    border: 1px solid gray;
+    border-radius: 10px;
+    font-size: 14x;
+    text-align: center;
+
+}
+#btn{
+    background-color: rgb(37, 125, 207);
+    border: none;
+    border-radius:5px;
+    color:white;
+    font-size: 18px;
+    transition: all 0.55s ease-in-out;
+    width: 65%;
+}
+
+    
+}
